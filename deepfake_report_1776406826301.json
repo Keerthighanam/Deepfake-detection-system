@@ -1,0 +1,91 @@
+{
+  "action": "Medium Risk — Validate metadata and original source information.",
+  "confidence": "High",
+  "ensemble_metrics": {
+    "CNN + RNN": {
+      "accuracy": 0.81,
+      "f1_score": 0.8,
+      "model": "CNN + RNN",
+      "precision": 0.8,
+      "recall": 0.8
+    },
+    "CNN + RNN + Transformer": {
+      "accuracy": 0.82,
+      "f1_score": 0.81,
+      "model": "CNN + RNN + Transformer",
+      "precision": 0.81,
+      "recall": 0.81
+    },
+    "CNN + Transformer": {
+      "accuracy": 0.83,
+      "f1_score": 0.81,
+      "model": "CNN + Transformer",
+      "precision": 0.8,
+      "recall": 0.82
+    },
+    "RNN + Transformer": {
+      "accuracy": 0.8,
+      "f1_score": 0.78,
+      "model": "RNN + Transformer",
+      "precision": 0.78,
+      "recall": 0.79
+    }
+  },
+  "fake_probability": 52.1,
+  "frames_analyzed": 40,
+  "individual_metrics": {
+    "CNN": {
+      "accuracy": 0.78,
+      "f1_score": 0.78,
+      "model": "CNN",
+      "precision": 0.78,
+      "recall": 0.78
+    },
+    "RNN_LSTM": {
+      "accuracy": 0.8,
+      "f1_score": 0.78,
+      "model": "RNN_LSTM",
+      "precision": 0.76,
+      "recall": 0.81
+    },
+    "Transformer": {
+      "accuracy": 0.75,
+      "f1_score": 0.73,
+      "model": "Transformer",
+      "precision": 0.75,
+      "recall": 0.72
+    }
+  },
+  "model_breakdown": {
+    "CNN": 57,
+    "Ensemble": 52.1,
+    "RNN_LSTM": 48.7,
+    "Transformer": 50.7
+  },
+  "models_used": [
+    "CNN",
+    "RNN_LSTM",
+    "Transformer"
+  ],
+  "raw_scores": {
+    "CNN": 57,
+    "RNN_LSTM": 48.7,
+    "Transformer": 50.7
+  },
+  "real_probability": 47.9,
+  "result": "FAKE",
+  "risk_level": "medium",
+  "status": "success",
+  "threat_score": 52,
+  "mitigation_plan": [
+    "Ensemble Learning — CNN + RNN + Transformer combined",
+    "Frame Sampling — 40 evenly-spaced frames per video",
+    "Threshold Optimization — 0.30 (low), 0.70 (high) thresholds",
+    "Dataset Balancing — equal real and fake training samples"
+  ],
+  "risk_thresholds": {
+    "0.0-0.3": "Low Risk",
+    "0.3-0.7": "Medium Risk",
+    "0.7-1.0": "High Risk"
+  }
+}
